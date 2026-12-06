@@ -8,197 +8,272 @@
 </head>
 <body>
 
-    <div class="marquee-wrap">
-        <marquee class="top-marquee" behavior="scroll" direction="left" scrollamount="5">
-            NURUL HUSNA ABDULLAH ZAWAWI • DIPLOMA IN INFORMATION MANAGEMENT (SI110) • UITM SEGAMAT
-        </marquee>
+    <!-- Ambient background glow -->
+    <div class="bg-orb orb-one" aria-hidden="true"></div>
+    <div class="bg-orb orb-two" aria-hidden="true"></div>
+
+    <!-- Full-width top marquee bar -->
+    <div class="marquee-full-wrap">
+        <div class="marquee-inner">
+            <marquee class="top-marquee" behavior="scroll" direction="left" scrollamount="5">
+                IMD318 - INTRODUCTION TO WEB CONTENT MANAGEMENT AND DESIGN &nbsp;&nbsp; &bull; &nbsp;&nbsp; NURUL HUSNA BINTI ABDULLAH ZAWAWI &nbsp;&nbsp; &bull; &nbsp;&nbsp; UITM SEGAMAT
+            </marquee>
+        </div>
     </div>
 
-    <div class="page-wrapper">
-        <!-- Left navigation sidebar -->
-        <nav class="left-sidebar" aria-label="Main navigation">
-            <div class="sidebar-brand">
-                <span class="brand-tag">PORTFOLIO</span>
-                <div class="brand-name">HUSNAAWIE</div>
+    <div class="page-wrapper top-nav-layout">
+        <!-- Top summary box wrapping brand name, navigation, clock, and text size controls -->
+        <header class="top-summary-box">
+            <div class="top-brand-stack">
+                <span class="brand-tag">NURUL HUSNA</span>
+                <span class="brand-code-plain">2024413404</span>
             </div>
 
-            <div class="clock-box" aria-live="polite">
-                <div id="clock-date" class="clock-date-txt">Fri, 04 Dec 2026</div>
-                <div id="clock-time" class="clock-time-txt">01:44:00 AM</div>
-            </div>
+            <nav class="top-nav-list" aria-label="Main navigation">
+                <a href="index.html" class="top-nav-link active" aria-current="page">HOME</a>
+                <a href="biodata.html" class="top-nav-link">BIODATA</a>
+                <a href="education.html" class="top-nav-link">EDUCATION</a>
+                <a href="experience.html" class="top-nav-link">EXPERIENCE</a>
+                <a href="family.html" class="top-nav-link">FAMILY</a>
+                <a href="gallery.html" class="top-nav-link">GALLERY</a>
+                <a href="contact.html" class="top-nav-link">CONTACT</a>
+            </nav>
 
-            <div class="nav-list">
-                <a href="index.html" class="nav-link active">HOME</a>
-                <a href="biodata.html" class="nav-link">BIODATA</a>
-                <a href="education.html" class="nav-link">EDUCATION</a>
-                <a href="experience.html" class="nav-link">EXPERIENCE</a>
-                <a href="family.html" class="nav-link">FAMILY</a>
-                <a href="gallery.html" class="nav-link">GALLERY</a>
-                <a href="contact.html" class="nav-link">CONTACT</a>
-            </div>
+            <div class="top-controls">
+                <!-- Date and time wrapped with dashed border -->
+                <div class="clock-inline" aria-live="polite">
+                    <span id="clock-date" class="clock-date-txt">Sun, 06 Dec 2026</span>
+                    <span class="clock-sep" aria-hidden="true">&bull;</span>
+                    <span id="clock-time" class="clock-time-txt">05:19:00 PM</span>
+                </div>
 
-            <div class="sidebar-text-size" aria-label="Font size controls">
-                <span class="dock-label">Text Size</span>
-                <div class="dock-buttons">
+                <div class="dock-buttons" role="group" aria-label="Font size controls">
                     <button type="button" class="font-btn" onclick="changeFontSize(-1)" title="Decrease text size">A-</button>
                     <button type="button" class="font-btn" onclick="resetFontSize()" title="Reset text size">A</button>
                     <button type="button" class="font-btn" onclick="changeFontSize(1)" title="Increase text size">A+</button>
                 </div>
             </div>
-        </nav>
+        </header>
 
-        <!-- Main content area -->
         <main class="content-area">
             <!-- Hero introduction card -->
-            <section class="hero-box reveal">
+            <section class="hero-box reveal active-reveal">
                 <div class="hero-left">
-                    <div class="header-top-row">
-                        <span class="hero-kicker">Information Management • SI110</span>
-                        <span class="status-pill">UiTM Segamat</span>
+                    <div class="hero-pill-row">
+                        <span class="hero-kicker">&#10022; HUSNAAWIE'S SPACE</span>
                     </div>
+
                     <h1 class="big-hi">Hi, <span>I'm Husna</span></h1>
-                    <p class="hero-desc">
-                        Life is a continuous journey of learning and discovery. Through every challenge and opportunity, I strive to grow, improve and create a meaningful future.
+
+                    <p class="hero-intro" style="text-align: justify;">
+                        Welcome to my personal website! My name is Nurul Husna, an Information Science (SI110) student at UiTM Segamat. This website is a digital corner where you can get to know me better—from my studies and internship experiences to the little things and people that inspire me every day.
                     </p>
-                    <div class="hero-tags">
-                        <span class="mini-pill mulberry-pill">HUSNAAWIE</span>
-                        <span class="mini-pill accent-pill">Records &amp; Information</span>
+
+                    <!-- Explore More call-to-action button -->
+                    <div class="explore-cta-wrap">
+                        <button type="button" class="explore-more-box" onclick="goToExplore()">
+                            <span class="explore-more-glow" aria-hidden="true">&#10022;</span>
+                            <span class="explore-more-text">Explore More</span>
+                            <span class="explore-more-sub">6 Sections Inside</span>
+                            <span class="explore-more-arrow" aria-hidden="true">&darr;</span>
+                        </button>
                     </div>
                 </div>
 
                 <div class="hero-right">
-                    <figure class="photo-frame">
-                        <img src="home1.jpg" alt="Nurul Husna portrait">
-                        <figcaption class="photo-caption">Nurul Husna • husnaawie</figcaption>
-                    </figure>
+                    <div class="photo-stack">
+                        <span class="float-sparkle s-one" aria-hidden="true">&#10022;</span>
+                        <span class="float-sparkle s-two" aria-hidden="true">&#10023;</span>
+                        <button type="button" class="photo-trigger-btn" onclick="openPhotoLightbox('home1.jpg', 'Nurul Husna portrait')" title="Click to view full photo" aria-label="View full photo of Nurul Husna">
+                            <figure class="photo-frame">
+                                <span class="tape-strip" aria-hidden="true"></span>
+                                <img src="home1.jpg" alt="Nurul Husna portrait">
+                                <figcaption class="photo-caption">Everyday Moments &bull; Click to Enlarge</figcaption>
+                            </figure>
+                        </button>
+                    </div>
                 </div>
             </section>
 
-            <!-- Quote and program highlight strip -->
+            <!-- Dashed quote banner -->
             <section class="story-banner reveal">
+                <span class="quote-mark" aria-hidden="true">&#10077;</span>
                 <p>
-                    &ldquo;Every record tells a story, and every chapter shapes who I become.&rdquo;
+                    Life is a continuous journey of learning and discovery. Through every challenge and opportunity, I strive to grow, improve and create a meaningful future.
                 </p>
-                <span class="story-badge">SI110 • UITM</span>
             </section>
 
-            <!-- Explore Section -->
+            <!-- Explore section (2 boxes per row, editorial card layout) -->
             <section class="preview-section reveal" id="portfolio-preview">
-                <div class="preview-top">
+                <div class="preview-header-bar">
                     <div class="section-header">
                         <div class="eyebrow-row">
-                            <span class="section-eyebrow">EXPLORE</span>
-                            <span class="section-count" id="cardCountBadge">6 Sections</span>
+                            <span class="section-eyebrow">&#10022; PORTFOLIO DIRECTORY</span>
+                            <span class="section-count">6 Sections</span>
                         </div>
-                        <h3 class="section-heading">Discover More About Me</h3>
-                        <p class="section-subtext">Select a section below to view my background, academic journey, internship, and personal life.</p>
-                    </div>
-
-                    <div class="filter-pills" role="tablist" aria-label="Filter preview cards">
-                        <button type="button" class="filter-btn active" data-filter="all">All</button>
-                        <button type="button" class="filter-btn" data-filter="journey">Journey</button>
-                        <button type="button" class="filter-btn" data-filter="life">Life &amp; Snapshots</button>
+                        <h3 class="section-heading">Explore My World</h3>
+                        <p class="section-subtext">
+                            Pick a section below to dive deeper into my background, studies, internship placement, family, photo memories, and contact details.
+                        </p>
                     </div>
                 </div>
 
                 <div class="preview-grid">
-                    <a href="biodata.html" class="preview-card tab-mulberry reveal" data-category="life">
-                        <div class="card-media">
-                            <img src="home3.jpg" alt="Biodata preview">
+                    <a href="biodata.html" class="explore-ledger ledger-biodata reveal">
+                        <div class="ledger-top-row">
+                            <span class="ledger-topic">PROFILE</span>
+                            <span class="ledger-code">01</span>
                         </div>
-                        <div class="card-body">
-                            <span class="card-tag">01 • Personal</span>
-                            <div class="card-title-row">
+                        <div class="ledger-main-row">
+                            <span class="ledger-icon-ring">
+                                <svg class="ledger-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="8" r="4"></circle>
+                                    <path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6"></path>
+                                </svg>
+                            </span>
+                            <div class="ledger-body">
                                 <h4>Biodata</h4>
-                                <span class="card-arrow">&rarr;</span>
+                                <p>A concise overview of who I am, my background, and what I enjoy outside of studies.</p>
                             </div>
-                            <p>A concise overview of who I am, my background, and what I enjoy outside of studies.</p>
-                            <span class="card-link">View Biodata</span>
+                        </div>
+                        <div class="ledger-foot-row">
+                            <span class="ledger-cta">View Biodata</span>
+                            <span class="ledger-arrow">&rarr;</span>
                         </div>
                     </a>
 
-                    <a href="education.html" class="preview-card tab-accent reveal" data-category="journey">
-                        <div class="card-media">
-                            <img src="home4.jpg" alt="Education preview">
+                    <a href="education.html" class="explore-ledger ledger-education reveal">
+                        <div class="ledger-top-row">
+                            <span class="ledger-topic">ACADEMICS</span>
+                            <span class="ledger-code">02</span>
                         </div>
-                        <div class="card-body">
-                            <span class="card-tag">02 • Academics</span>
-                            <div class="card-title-row">
+                        <div class="ledger-main-row">
+                            <span class="ledger-icon-ring">
+                                <svg class="ledger-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 9L12 4 2 9l10 5 10-5z"></path>
+                                    <path d="M6 11v6c0 1.7 2.7 3 6 3s6-1.3 6-3v-6"></path>
+                                </svg>
+                            </span>
+                            <div class="ledger-body">
                                 <h4>Education</h4>
-                                <span class="card-arrow">&rarr;</span>
+                                <p>My schooling journey from primary and secondary years to Information Management at UiTM Segamat.</p>
                             </div>
-                            <p>My schooling path from primary and secondary years to Information Management at UiTM Segamat.</p>
-                            <span class="card-link">View Education</span>
+                        </div>
+                        <div class="ledger-foot-row">
+                            <span class="ledger-cta">View Education</span>
+                            <span class="ledger-arrow">&rarr;</span>
                         </div>
                     </a>
 
-                    <a href="experience.html" class="preview-card tab-mulberry reveal" data-category="journey">
-                        <div class="card-media">
-                            <img src="home5.jpg" alt="Experience preview">
+                    <a href="experience.html" class="explore-ledger ledger-experience reveal">
+                        <div class="ledger-top-row">
+                            <span class="ledger-topic">INTERNSHIP</span>
+                            <span class="ledger-code">03</span>
                         </div>
-                        <div class="card-body">
-                            <span class="card-tag">03 • Internship</span>
-                            <div class="card-title-row">
+                        <div class="ledger-main-row">
+                            <span class="ledger-icon-ring">
+                                <svg class="ledger-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="3" y="7" width="18" height="13" rx="2"></rect>
+                                    <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                                </svg>
+                            </span>
+                            <div class="ledger-body">
                                 <h4>Experience</h4>
-                                <span class="card-arrow">&rarr;</span>
+                                <p>Practical records and office experience in the Registration Department at Pejabat Tanah Kluang.</p>
                             </div>
-                            <p>Practical experience in the Registration Department during my internship at Pejabat Tanah Kluang.</p>
-                            <span class="card-link">View Experience</span>
+                        </div>
+                        <div class="ledger-foot-row">
+                            <span class="ledger-cta">View Experience</span>
+                            <span class="ledger-arrow">&rarr;</span>
                         </div>
                     </a>
 
-                    <a href="family.html" class="preview-card tab-accent reveal" data-category="life">
-                        <div class="card-media">
-                            <img src="home6.jpg" alt="Family preview">
+                    <a href="family.html" class="explore-ledger ledger-family reveal">
+                        <div class="ledger-top-row">
+                            <span class="ledger-topic">LOVED ONES</span>
+                            <span class="ledger-code">04</span>
                         </div>
-                        <div class="card-body">
-                            <span class="card-tag">04 • Family &amp; Home</span>
-                            <div class="card-title-row">
+                        <div class="ledger-main-row">
+                            <span class="ledger-icon-ring">
+                                <svg class="ledger-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 20s-7-4.4-7-10a4.3 4.3 0 0 1 7-3.3A4.3 4.3 0 0 1 19 10c0 5.6-7 10-7 10z"></path>
+                                </svg>
+                            </span>
+                            <div class="ledger-body">
                                 <h4>Family</h4>
-                                <span class="card-arrow">&rarr;</span>
+                                <p>Special moments and warmth with my parents, siblings, and home life in Johor.</p>
                             </div>
-                            <p>Moments with my family at home and my two cats, Micki &amp; Chimi.</p>
-                            <span class="card-link">View Family</span>
+                        </div>
+                        <div class="ledger-foot-row">
+                            <span class="ledger-cta">View Family</span>
+                            <span class="ledger-arrow">&rarr;</span>
                         </div>
                     </a>
 
-                    <a href="gallery.html" class="preview-card tab-mulberry reveal" data-category="life">
-                        <div class="card-media">
-                            <img src="home7.jpg" alt="Gallery preview">
+                    <a href="gallery.html" class="explore-ledger ledger-gallery reveal">
+                        <div class="ledger-top-row">
+                            <span class="ledger-topic">MEMORIES</span>
+                            <span class="ledger-code">05</span>
                         </div>
-                        <div class="card-body">
-                            <span class="card-tag">05 • Snapshots</span>
-                            <div class="card-title-row">
+                        <div class="ledger-main-row">
+                            <span class="ledger-icon-ring">
+                                <svg class="ledger-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                                    <circle cx="8.5" cy="9.5" r="1.5"></circle>
+                                    <path d="M21 15l-5-5L5 20"></path>
+                                </svg>
+                            </span>
+                            <div class="ledger-body">
                                 <h4>Gallery</h4>
-                                <span class="card-arrow">&rarr;</span>
+                                <p>Selected snapshots from campus life, internship placement, and everyday moments.</p>
                             </div>
-                            <p>Selected photographs from campus life, internship placement, and everyday moments.</p>
-                            <span class="card-link">View Gallery</span>
+                        </div>
+                        <div class="ledger-foot-row">
+                            <span class="ledger-cta">View Gallery</span>
+                            <span class="ledger-arrow">&rarr;</span>
                         </div>
                     </a>
 
-                    <a href="contact.html" class="preview-card tab-accent reveal" data-category="journey">
-                        <div class="card-media">
-                            <img src="home8.jpg" alt="Contact preview">
+                    <a href="contact.html" class="explore-ledger ledger-contact reveal">
+                        <div class="ledger-top-row">
+                            <span class="ledger-topic">CONNECT</span>
+                            <span class="ledger-code">06</span>
                         </div>
-                        <div class="card-body">
-                            <span class="card-tag">06 • Contact</span>
-                            <div class="card-title-row">
+                        <div class="ledger-main-row">
+                            <span class="ledger-icon-ring">
+                                <svg class="ledger-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                                    <path d="M3 7l9 6 9-6"></path>
+                                </svg>
+                            </span>
+                            <div class="ledger-body">
                                 <h4>Contact</h4>
-                                <span class="card-arrow">&rarr;</span>
+                                <p>How to reach out for academic inquiries, correspondence, or networking.</p>
                             </div>
-                            <p>Get in touch for inquiries, correspondence, or professional networking.</p>
-                            <span class="card-link">View Contact</span>
+                        </div>
+                        <div class="ledger-foot-row">
+                            <span class="ledger-cta">Get in Touch</span>
+                            <span class="ledger-arrow">&rarr;</span>
                         </div>
                     </a>
                 </div>
             </section>
 
-            <!-- Back-to-top button above copyright footer -->
-            <div class="top-arrow-wrap">
-                <button type="button" class="top-arrow-btn" onclick="scrollToTop()" title="Back to top" aria-label="Back to top">
-                    &uarr;
-                </button>
+            <!-- Next Section button (left) & back-to-top button (right) at bottom -->
+            <div class="bottom-nav-row">
+                <div class="bottom-nav-left">
+                    <a href="biodata.html" class="next-page-btn" onclick="goNextPage(event, 'biodata.html')">
+                        <span class="next-page-label">Next Section</span>
+                        <span class="next-page-title">Biodata</span>
+                        <span class="next-page-arrow" aria-hidden="true">&rarr;</span>
+                    </a>
+                </div>
+
+                <div class="top-arrow-wrap">
+                    <button type="button" class="top-arrow-btn" onclick="scrollToTop()" title="Back to top" aria-label="Back to top">
+                        &uarr;
+                    </button>
+                </div>
             </div>
 
             <!-- Page footer -->
@@ -211,7 +286,16 @@
         </main>
     </div>
 
+    <!-- Full photo lightbox modal -->
+    <div class="photo-lightbox" id="photo-lightbox" role="dialog" aria-modal="true" aria-label="Full size photo preview" onclick="handleLightboxBackdrop(event)">
+        <div class="photo-lightbox-box">
+            <button type="button" class="photo-lightbox-close" onclick="closePhotoLightbox()" aria-label="Close photo preview" title="Close">&times;</button>
+            <img id="lightbox-img" src="" alt="" class="photo-lightbox-img">
+        </div>
+    </div>
+
     <script>
+        // Update live date and 12-hour clock display
         function updateClock() {
             const now = new Date();
 
@@ -222,7 +306,7 @@
                 year: 'numeric'
             });
 
-            const timeStr = now.toLocaleTimeString('en-MY', {
+            const timeStr = now.toLocaleTimeString('en-US', {
                 hour: '2-digit',
                 minute: '2-digit',
                 second: '2-digit',
@@ -236,17 +320,20 @@
             if (timeEl) timeEl.textContent = timeStr;
         }
 
+        // Adjust root font size within clamped percentage bounds
         let currentFontPercent = 100;
         function changeFontSize(step) {
             currentFontPercent = Math.min(130, Math.max(85, currentFontPercent + (step * 10)));
             document.documentElement.style.fontSize = currentFontPercent + '%';
         }
 
+        // Reset root font size back to 100%
         function resetFontSize() {
             currentFontPercent = 100;
             document.documentElement.style.fontSize = '100%';
         }
 
+        // Smoothly scroll back to the top of the page
         function scrollToTop() {
             window.scrollTo({
                 top: 0,
@@ -254,37 +341,84 @@
             });
         }
 
+        // Navigate smoothly to the next section page
+        function goNextPage(event, targetUrl) {
+            event.preventDefault();
+            document.body.classList.add('slide-next-out');
+            setTimeout(() => {
+                window.location.href = targetUrl;
+            }, 260);
+        }
+
+        // Scroll to the Explore section and trigger pop highlight animation
+        function goToExplore() {
+            const target = document.getElementById('portfolio-preview');
+            if (!target) return;
+
+            target.classList.add('active-reveal');
+            target.querySelectorAll('.reveal').forEach(card => {
+                card.classList.add('active-reveal');
+            });
+
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            target.classList.remove('enter-pop');
+            void target.offsetWidth;
+            target.classList.add('enter-pop');
+        }
+
+        // Open full-size photo lightbox modal
+        function openPhotoLightbox(src, altText) {
+            const lightbox = document.getElementById('photo-lightbox');
+            const img = document.getElementById('lightbox-img');
+            if (img) {
+                img.src = src;
+                img.alt = altText || 'Full size photo';
+            }
+            if (lightbox) {
+                lightbox.classList.add('is-open');
+            }
+        }
+
+        // Close full-size photo lightbox modal
+        function closePhotoLightbox() {
+            const lightbox = document.getElementById('photo-lightbox');
+            if (lightbox) {
+                lightbox.classList.remove('is-open');
+            }
+        }
+
+        // Close lightbox when clicking outside the photo box
+        function handleLightboxBackdrop(event) {
+            if (event.target && event.target.id === 'photo-lightbox') {
+                closePhotoLightbox();
+            }
+        }
+
+        // Reveal elements as they enter the viewport
+        function revealOnScroll() {
+            const reveals = document.querySelectorAll('.reveal');
+            const triggerBottom = window.innerHeight * 0.92;
+            reveals.forEach(el => {
+                const top = el.getBoundingClientRect().top;
+                if (top < triggerBottom) {
+                    el.classList.add('active-reveal');
+                }
+            });
+        }
+
+        // Close lightbox on Escape key press
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                closePhotoLightbox();
+            }
+        });
+
+        // Initialize clock and scroll reveal listeners on DOM load
         document.addEventListener('DOMContentLoaded', () => {
             updateClock();
             setInterval(updateClock, 1000);
-
-            const filterButtons = document.querySelectorAll('.filter-btn');
-            const previewCards = document.querySelectorAll('.preview-card');
-            const countBadge = document.getElementById('cardCountBadge');
-
-            filterButtons.forEach(btn => {
-                btn.addEventListener('click', () => {
-                    filterButtons.forEach(b => b.classList.remove('active'));
-                    btn.classList.add('active');
-
-                    const selected = btn.getAttribute('data-filter');
-                    let visibleCount = 0;
-
-                    previewCards.forEach(card => {
-                        const category = card.getAttribute('data-category');
-                        if (selected === 'all' || category === selected) {
-                            card.classList.remove('hidden-card');
-                            visibleCount++;
-                        } else {
-                            card.classList.add('hidden-card');
-                        }
-                    });
-
-                    if (countBadge) {
-                        countBadge.textContent = `${visibleCount} ${visibleCount === 1 ? 'Section' : 'Sections'}`;
-                    }
-                });
-            });
+            revealOnScroll();
+            window.addEventListener('scroll', revealOnScroll);
         });
     </script>
 
