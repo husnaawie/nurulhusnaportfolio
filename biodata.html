@@ -3,33 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biodata | Nurul Husna</title>
+    <title>Biodata | Nurul Husna (HUSNAAWIE)</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="biodata.css">
 </head>
 <body>
 
-    <!-- Full-width top marquee banner -->
+    <!-- 1. Full-width top marquee bar -->
     <div class="marquee-full-wrap">
         <div class="marquee-inner">
             <marquee class="top-marquee" behavior="scroll" direction="left" scrollamount="5">
-                IMD318 - INTRODUCTION TO WEB CONTENT MANAGEMENT AND DESIGN &nbsp;&nbsp; • &nbsp;&nbsp; NURUL HUSNA BINTI ABDULLAH ZAWAWI &nbsp;&nbsp; • &nbsp;&nbsp; UITM SEGAMAT
+                IMD318 - INTRODUCTION TO WEB CONTENT MANAGEMENT AND DESIGN &nbsp;&nbsp; &bull; &nbsp;&nbsp; NURUL HUSNA BINTI ABDULLAH ZAWAWI &nbsp;&nbsp; &bull; &nbsp;&nbsp; UITM SEGAMAT
             </marquee>
         </div>
     </div>
 
     <div class="page-wrapper top-nav-layout">
 
-        <!-- Top summary box wrapping brand, navigation links, clock, and text size controls -->
+        <!-- 2. Top summary box wrapping brand name, navigation, clock, and text size controls -->
         <header class="top-summary-box">
             <div class="top-brand-stack">
                 <span class="brand-tag">NURUL HUSNA</span>
-                <span class="brand-code-plain">SI110</span>
+                <span class="brand-code-plain">2024413404</span>
             </div>
 
             <nav class="top-nav-list" aria-label="Main navigation">
                 <a href="index.html" class="top-nav-link">HOME</a>
-                <a href="biodata.html" class="top-nav-link active">BIODATA</a>
+                <a href="biodata.html" class="top-nav-link active" aria-current="page">BIODATA</a>
                 <a href="education.html" class="top-nav-link">EDUCATION</a>
                 <a href="experience.html" class="top-nav-link">EXPERIENCE</a>
                 <a href="family.html" class="top-nav-link">FAMILY</a>
@@ -39,9 +39,9 @@
 
             <div class="top-controls">
                 <div class="clock-inline" aria-live="polite">
-                    <span id="date" class="clock-date-txt">Loading...</span>
-                    <span class="clock-sep" aria-hidden="true">•</span>
-                    <span id="time" class="clock-time-txt">00:00:00 AM</span>
+                    <span id="clock-date" class="clock-date-txt">Sun, 06 Dec 2026</span>
+                    <span class="clock-sep" aria-hidden="true">&bull;</span>
+                    <span id="clock-time" class="clock-time-txt">04:38:00 PM</span>
                 </div>
 
                 <div class="dock-buttons" role="group" aria-label="Font size controls">
@@ -57,196 +57,315 @@
 
             <section id="biodata" class="section active-section">
 
-                <!-- Main section heading -->
-                <h2 class="page-section-title">Biodata</h2>
+                <!-- Section heading -->
+                <h2 class="page-section-title">&#10022; About Me</h2>
 
-                <!-- Profile header banner -->
-                <div class="biodata-header-card">
+                <!-- Left photo + right personal information layout -->
+                <div class="biodata-split-layout">
 
-                    <div class="biodata-top-photo">
-                        <img src="biodata1.jpg" alt="Nurul Husna" class="biodata-photo">
+                    <div class="biodata-left-photo-card">
+                        <button type="button" class="biodata-photo-trigger" onclick="openPhotoLightbox('biodata1.jpg', 'Nurul Husna')" title="Click to view full photo" aria-label="View full photo of Nurul Husna">
+                            <img src="biodata1.jpg" alt="Nurul Husna" class="biodata-photo">
+                        </button>
+
+                        <nav class="photo-quick-nav" aria-label="Jump to section">
+                            <a href="#details-section" class="photo-jump-btn">
+                                <span class="photo-jump-num">01</span>
+                                <span class="photo-jump-text">Details</span>
+                            </a>
+                            <a href="#interests-section" class="photo-jump-btn">
+                                <span class="photo-jump-num">02</span>
+                                <span class="photo-jump-text">Interests</span>
+                            </a>
+                            <a href="#strengths-section" class="photo-jump-btn">
+                                <span class="photo-jump-num">03</span>
+                                <span class="photo-jump-text">Strengths</span>
+                            </a>
+                            <a href="#music-section" class="photo-jump-btn">
+                                <span class="photo-jump-num">04</span>
+                                <span class="photo-jump-text">Playlist</span>
+                            </a>
+                        </nav>
                     </div>
 
-                    <div class="biodata-intro-text">
-                        <h3>Nurul Husna binti Abdullah Zawawi</h3>
+                    <div class="biodata-block biodata-right-info" id="details-section">
 
-                        <p>
-                            Hello, I'm Husna, but most of people used to call me una. I am a Diploma in Information Management student at Universiti Teknologi MARA (UiTM). I am interested in records management, information organisation and administrative work.
-                        </p>
+                        <div class="block-head">
+                            <span class="block-badge">01 &middot; DETAILS</span>
+                            <h3>Personal Information</h3>
+                        </div>
 
-                        <div class="quick-vibe-row">
-                            <span class="vibe-pill">SI110 · UiTM Segamat</span>
-                            <span class="vibe-pill">Neat &amp; Organised</span>
-                            <span class="vibe-pill">Cat &amp; K-Drama Fan</span>
+                        <div class="biodata-info-list">
+
+                            <div class="biodata-mini-box info-pink">
+                                <span class="info-icon" aria-hidden="true">&#10022;</span>
+                                <div class="info-content">
+                                    <span class="biodata-label">Full Name</span>
+                                    <span class="biodata-value">Nurul Husna binti Abdullah Zawawi</span>
+                                </div>
+                            </div>
+
+                            <div class="biodata-mini-box info-blue">
+                                <span class="info-icon" aria-hidden="true">&#10023;</span>
+                                <div class="info-content">
+                                    <span class="biodata-label">Age</span>
+                                    <span class="biodata-value">20 years old</span>
+                                </div>
+                            </div>
+
+                            <div class="biodata-mini-box info-gold">
+                                <span class="info-icon" aria-hidden="true">&#10048;</span>
+                                <div class="info-content">
+                                    <span class="biodata-label">Date of Birth</span>
+                                    <span class="biodata-value">1 September 2006</span>
+                                </div>
+                            </div>
+
+                            <div class="biodata-mini-box info-pink">
+                                <span class="info-icon" aria-hidden="true">&#10070;</span>
+                                <div class="info-content">
+                                    <span class="biodata-label">Place of Birth</span>
+                                    <span class="biodata-value">Hospital Bandar Segamat</span>
+                                </div>
+                            </div>
+
+                            <div class="biodata-mini-box info-blue">
+                                <span class="info-icon" aria-hidden="true">&#9733;</span>
+                                <div class="info-content">
+                                    <span class="biodata-label">Ambition</span>
+                                    <span class="biodata-value">Officer</span>
+                                </div>
+                            </div>
+
+                            <div class="biodata-mini-box info-gold">
+                                <span class="info-icon" aria-hidden="true">&#9790;</span>
+                                <div class="info-content">
+                                    <span class="biodata-label">Religion</span>
+                                    <span class="biodata-value">Islam</span>
+                                </div>
+                            </div>
+
+                            <div class="biodata-mini-box info-pink">
+                                <span class="info-icon" aria-hidden="true">&#10047;</span>
+                                <div class="info-content">
+                                    <span class="biodata-label">Nationality</span>
+                                    <span class="biodata-value">Malaysia</span>
+                                </div>
+                            </div>
+
+                            <div class="biodata-mini-box info-blue">
+                                <span class="info-icon" aria-hidden="true">&#9672;</span>
+                                <div class="info-content">
+                                    <span class="biodata-label">Marital Status</span>
+                                    <span class="biodata-value">Single</span>
+                                </div>
+                            </div>
+
                         </div>
                     </div>
 
                 </div>
 
-                <!-- Quick summary cards -->
-                <div class="highlights-strip">
-
-                    <div class="highlight-stat">
-                        <span class="stat-num">20</span>
-                        <span class="stat-label">Years Old</span>
-                    </div>
-
-                    <div class="highlight-stat">
-                        <span class="stat-num">SI110</span>
-                        <span class="stat-label">Info Management</span>
-                    </div>
-
-                    <div class="highlight-stat">
-                        <span class="stat-num">Officer</span>
-                        <span class="stat-label">Future Goal</span>
-                    </div>
-
-                </div>
-
-                <!-- About me summary -->
-                <div class="biodata-block">
+                <!-- Interests section -->
+                <div class="biodata-block" id="interests-section">
 
                     <div class="block-head">
-                        <h3>About Me</h3>
+                        <span class="block-badge">02 &middot; INTERESTS</span>
+                        <h3>Interests</h3>
                     </div>
 
                     <p class="biodata-subdesc">
-                        I am a Diploma in Information Management (SI110) student at UiTM Segamat
-                        who enjoys keeping records neat, organising files, and learning steady
-                        office workflows. During my two-month industrial training in the
-                        Registration Department at Pejabat Tanah Kluang, I gained hands-on
-                        experience handling closed files, inactive record lists, and daily
-                        administrative tasks. Outside coursework, I like calm routines,
-                        cats, and K-dramas.
+                        Click any interest card to view my list and reasons why I like them:
                     </p>
 
-                </div>
+                    <div class="interest-grid">
 
-                <!-- Basic personal details -->
-                <div class="biodata-block">
+                        <div class="interest-card interest-pink interest-expandable" role="button" tabindex="0" aria-expanded="false" onclick="toggleInterestList(this)" onkeydown="handleInterestKey(event, this)">
+                            <div class="interest-body">
+                                <div class="interest-title-row">
+                                    <div class="interest-heading-wrap">
+                                        <h4>K-Dramas</h4>
+                                        <span class="interest-kind-pill">LIST</span>
+                                    </div>
+                                    <span class="interest-toggle-hint">Tap for list &darr;</span>
+                                </div>
+                                <p>Relaxing and watching series during free time.</p>
 
-                    <div class="block-head">
-                        <h3>Personal Information</h3>
+                                <div class="interest-list-panel" aria-label="Favourite K-Dramas list">
+                                    <ol class="interest-ordered-list">
+                                        <li>True Beauty</li>
+                                        <li>Spirit Fingers</li>
+                                        <li>Lovely Runner</li>
+                                        <li>No Tail to Tell</li>
+                                        <li>End-Dead Job</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="interest-card interest-blue interest-expandable" role="button" tabindex="0" aria-expanded="false" onclick="toggleInterestList(this)" onkeydown="handleInterestKey(event, this)">
+                            <div class="interest-body">
+                                <div class="interest-title-row">
+                                    <div class="interest-heading-wrap">
+                                        <h4>Cats</h4>
+                                        <span class="interest-kind-pill">WHY</span>
+                                    </div>
+                                    <span class="interest-toggle-hint">Tap for reasons &darr;</span>
+                                </div>
+                                <p>Caring for and playing with cats at home.</p>
+
+                                <div class="interest-list-panel" aria-label="Reasons I like cats">
+                                    <ol class="interest-ordered-list">
+                                        <li>Micki and Chimi make the house feel lively</li>
+                                        <li>Napping on the ironing board is always funny.</li>
+                                        <li>Chasing small toys keeps them playful</li>
+                                        <li>Playfully teasing them until they nibble my hand is fun</li>
+                                        <li>Being shy around visitors is cute</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="interest-card interest-gold interest-expandable" role="button" tabindex="0" aria-expanded="false" onclick="toggleInterestList(this)" onkeydown="handleInterestKey(event, this)">
+                            <div class="interest-body">
+                                <div class="interest-title-row">
+                                    <div class="interest-heading-wrap">
+                                        <h4>Reading</h4>
+                                        <span class="interest-kind-pill">LIST</span>
+                                    </div>
+                                    <span class="interest-toggle-hint">Tap for list &darr;</span>
+                                </div>
+                                <p>Reading comics and novels.</p>
+
+                                <div class="interest-list-panel" aria-label="Favourite reading list">
+                                    <ol class="interest-ordered-list">
+                                        <li>Diam-diam Suka Kamu <span class="reading-tag novel-tag">Novel</span></li>
+                                        <li>Stesen Hikayat <span class="reading-tag novel-tag">Novel</span></li>
+                                        <li>Kronikel Sang Kucing Pengembara <span class="reading-tag novel-tag">Novel</span></li>
+                                        <li>Lawak Pasal Meow <span class="reading-tag comics-tag">Comics</span></li>
+                                        <li>Lawak Kampus <span class="reading-tag comics-tag">Comics</span></li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="interest-card interest-pink interest-expandable" role="button" tabindex="0" aria-expanded="false" onclick="toggleInterestList(this)" onkeydown="handleInterestKey(event, this)">
+                            <div class="interest-body">
+                                <div class="interest-title-row">
+                                    <div class="interest-heading-wrap">
+                                        <h4>Fishing</h4>
+                                        <span class="interest-kind-pill">WHY</span>
+                                    </div>
+                                    <span class="interest-toggle-hint">Tap for reasons &darr;</span>
+                                </div>
+                                <p>Enjoying calm fishing moments and outdoor time.</p>
+
+                                <div class="interest-list-panel" aria-label="Reasons I like fishing">
+                                    <ol class="interest-ordered-list">
+                                        <li>Strengthens bonds with my family fishing together in the ditch in front of our house</li>
+                                        <li>Fishing in the ditch in front of our house is easy</li>
+                                        <li>Brings calm outdoor time</li>
+                                        <li>Teaches patience when waiting for a bite</li>
+                                        <li>Teaches me not to give up—just try another spot</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
 
-                    <div class="biodata-info-list">
-
-                        <div class="biodata-mini-box">
-                            <span class="biodata-label">Full Name</span>
-                            <span class="biodata-value">Nurul Husna binti Abdullah Zawawi</span>
-                        </div>
-
-                        <div class="biodata-mini-box">
-                            <span class="biodata-label">Age</span>
-                            <span class="biodata-value">20 years old</span>
-                        </div>
-
-                        <div class="biodata-mini-box">
-                            <span class="biodata-label">Date of Birth</span>
-                            <span class="biodata-value">1 September 2006</span>
-                        </div>
-
-                        <div class="biodata-mini-box">
-                            <span class="biodata-label">Place of Birth</span>
-                            <span class="biodata-value">Hospital Bandar Segamat</span>
-                        </div>
-
-                        <div class="biodata-mini-box">
-                            <span class="biodata-label">Ambition</span>
-                            <span class="biodata-value">Officer</span>
-                        </div>
-
-                        <div class="biodata-mini-box">
-                            <span class="biodata-label">Religion</span>
-                            <span class="biodata-value">Islam</span>
-                        </div>
-
-                        <div class="biodata-mini-box">
-                            <span class="biodata-label">Nationality</span>
-                            <span class="biodata-value">Malaysia</span>
-                        </div>
-
-                        <div class="biodata-mini-box">
-                            <span class="biodata-label">Marital Status</span>
-                            <span class="biodata-value">Single</span>
-                        </div>
-
-                    </div>
                 </div>
 
                 <!-- Everyday skills and strengths -->
-                <div class="biodata-block">
+                <div class="biodata-block" id="strengths-section">
 
                     <div class="block-head">
+                        <span class="block-badge">03 &middot; STRENGTHS</span>
                         <h3>Skills &amp; Everyday Strengths</h3>
                     </div>
 
                     <p class="biodata-subdesc">
-                        A few things I enjoy and pick up easily from classes,
-                        personal projects, and internship days. Click a tag to read more.
+                        Click a tag to read more:
                     </p>
 
                     <div class="skills-grid">
 
-                        <div class="skill-card">
+                        <div class="skill-card skill-pink">
                             <span class="card-index">01</span>
-                            <h4>Organising &amp; Filing</h4>
+                            <h4>Active Listening</h4>
                             <p>
-                                Keeping files sorted, checking record lists,
-                                and making messy folders easy to follow.
+                                Paying close attention to instructions, feedback, and discussions before acting.
                             </p>
 
                             <div class="skill-tags">
                                 <button type="button" class="skill-chip active-chip"
-                                    data-skill-note="File &amp; Inventory: Got hands-on practice sorting closed files and listing inactive records during my registration internship.">
-                                    File &amp; Inventory
+                                    data-skill-note="Clear Focus: Carefully listening to supervisors' briefings during my registration internship so tasks are done accurately.">
+                                    Clear Focus
                                 </button>
 
                                 <button type="button" class="skill-chip"
-                                    data-skill-note="Neat Notes &amp; Tracking: Like keeping checklists, schedules, and simple trackers tidy so nothing slips.">
-                                    Neat Tracking
+                                    data-skill-note="Attentive: Taking notes and understanding what teammates or lecturers need before jumping into a task.">
+                                    Attentive
                                 </button>
                             </div>
                         </div>
 
-                        <div class="skill-card">
+                        <div class="skill-card skill-blue">
                             <span class="card-index">02</span>
-                            <h4>Web &amp; Basic Coding</h4>
+                            <h4>Computer Literacy</h4>
                             <p>
-                                Tweaking HTML and CSS layouts, building simple
-                                pages, and experimenting with basic C++ logic.
+                                Comfortable using office software, digital record systems, and basic web tools.
                             </p>
 
                             <div class="skill-tags">
                                 <button type="button" class="skill-chip"
-                                    data-skill-note="HTML &amp; CSS Tweaks: Enjoy styling pages, adjusting colours and spacing, and adding small interactive buttons.">
-                                    HTML &amp; CSS
+                                    data-skill-note="Office &amp; Systems: Experienced with Microsoft Word, Excel, PowerPoint, and land office record systems like i-Tanah and SPTBweb.">
+                                    Office &amp; Systems
                                 </button>
 
                                 <button type="button" class="skill-chip"
-                                    data-skill-note="C++ Basics: Familiar with writing menu loops, conditions, and formatted text output in console apps.">
-                                    C++ Basics
+                                    data-skill-note="Web &amp; Canva: Able to build simple HTML &amp; CSS web pages and design clean layouts using Canva.">
+                                    Web &amp; Canva
                                 </button>
                             </div>
                         </div>
 
-                        <div class="skill-card">
+                        <div class="skill-card skill-gold">
                             <span class="card-index">03</span>
-                            <h4>Steady &amp; Cooperative</h4>
+                            <h4>Interpersonal Skills</h4>
                             <p>
-                                Patient when checking details, easy to work with
-                                in a group, and consistent once a routine is set.
+                                Communicating politely, cooperating well, and adapting smoothly in group settings.
                             </p>
 
                             <div class="skill-tags">
                                 <button type="button" class="skill-chip"
-                                    data-skill-note="Careful Checking: Prefer double-checking small details rather than rushing through a page or list.">
-                                    Careful Checking
+                                    data-skill-note="Teamwork: Working comfortably with classmates and office staff to complete shared duties smoothly.">
+                                    Teamwork
                                 </button>
 
                                 <button type="button" class="skill-chip"
-                                    data-skill-note="Team Spirit: Happy to chip in on group tasks, event prep, and shared assignments.">
-                                    Team Spirit
+                                    data-skill-note="Good Rapport: Maintaining a friendly, respectful attitude when dealing with colleagues, lecturers, and visitors.">
+                                    Good Rapport
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="skill-card skill-pink">
+                            <span class="card-index">04</span>
+                            <h4>Leadership Skills</h4>
+                            <p>
+                                Taking initiative, guiding group progress, and staying accountable for shared goals.
+                            </p>
+
+                            <div class="skill-tags">
+                                <button type="button" class="skill-chip"
+                                    data-skill-note="Task Guidance: Helping divide group assignment roles fairly and keeping track of deadlines so everyone stays on pace.">
+                                    Task Guidance
+                                </button>
+
+                                <button type="button" class="skill-chip"
+                                    data-skill-note="Accountability: Stepping up when decisions are needed and making sure group tasks are completed properly.">
+                                    Accountability
                                 </button>
                             </div>
                         </div>
@@ -255,9 +374,8 @@
 
                     <!-- Selected skill description box -->
                     <div class="skill-spotlight-box" id="skill-spotlight-box">
-                        <strong>File &amp; Inventory:</strong>
-                        Got hands-on practice sorting closed files and listing inactive
-                        records during my registration internship.
+                        <strong>Clear Focus:</strong>
+                        Carefully listening to supervisors' briefings during my registration internship so tasks are done accurately.
                     </div>
 
                 </div>
@@ -266,23 +384,27 @@
                 <div class="biodata-block" id="music-section">
 
                     <div class="block-head">
+                        <span class="block-badge">04 &middot; PLAYLIST</span>
                         <h3>Favourite Songs &amp; Mood</h3>
                     </div>
 
                     <p class="biodata-subdesc">
-                        Four tracks from my rotation for calm focus,
-                        relaxing, and downtime.
+                        Slide sideways through tracks or switch to Spotlight View:
                     </p>
 
-                    <!-- Grid vs spotlight view switcher -->
+                    <!-- View mode switcher + active track indicator -->
                     <div class="spotify-toolbar">
-                        <button type="button" class="spotify-mode-btn active-mode" data-mode="grid">
-                            All 4 Tracks (Grid)
-                        </button>
+                        <div class="spotify-mode-group">
+                            <button type="button" class="spotify-mode-btn active-mode" data-mode="slide">
+                                Slide Strip
+                            </button>
 
-                        <button type="button" class="spotify-mode-btn" data-mode="single">
-                            Spotlight View
-                        </button>
+                            <button type="button" class="spotify-mode-btn" data-mode="single">
+                                Spotlight View
+                            </button>
+                        </div>
+
+                        <span class="spotify-counter" id="spotify-counter">01 / 04</span>
                     </div>
 
                     <!-- Track selector tabs for spotlight view -->
@@ -294,10 +416,13 @@
                     </div>
 
                     <!-- Spotify track cards -->
-                    <div class="spotify-embed-wrap" id="spotify-grid">
+                    <div class="spotify-embed-wrap slide-mode" id="spotify-grid">
 
-                        <div class="spotify-card" data-track-index="0">
-                            <span class="track-badge">01 · CHILL</span>
+                        <div class="spotify-card is-spotlight" data-track-index="0">
+                            <div class="spotify-card-top">
+                                <span class="track-badge">01 &middot; CHILL</span>
+                                <span class="track-tag-mini">LO-FI / CALM</span>
+                            </div>
                             <iframe title="Spotify Track 01 - Chill"
                                 src="https://open.spotify.com/embed/track/35o9a4iAfLl5jRmqMX9c1D?utm_source=generator&si=693369bcbe1f4737"
                                 width="100%" height="152" frameborder="0"
@@ -307,7 +432,10 @@
                         </div>
 
                         <div class="spotify-card" data-track-index="1">
-                            <span class="track-badge">02 · MOOD</span>
+                            <div class="spotify-card-top">
+                                <span class="track-badge">02 &middot; MOOD</span>
+                                <span class="track-tag-mini">SOFT / MOODY</span>
+                            </div>
                             <iframe title="Spotify Track 02 - Mood"
                                 src="https://open.spotify.com/embed/track/6xjBgCWC0pgNDvJzTz9JcZ?utm_source=generator&si=7c2d6048d92d4735"
                                 width="100%" height="152" frameborder="0"
@@ -317,7 +445,10 @@
                         </div>
 
                         <div class="spotify-card" data-track-index="2">
-                            <span class="track-badge">03 · VIBE</span>
+                            <div class="spotify-card-top">
+                                <span class="track-badge">03 &middot; VIBE</span>
+                                <span class="track-tag-mini">WARM / EASY</span>
+                            </div>
                             <iframe title="Spotify Track 03 - Vibe"
                                 src="https://open.spotify.com/embed/track/0ql6fgz8qk0pAEKrGeSppJ?utm_source=generator&si=1a810dad36634b26"
                                 width="100%" height="152" frameborder="0"
@@ -327,7 +458,10 @@
                         </div>
 
                         <div class="spotify-card" data-track-index="3">
-                            <span class="track-badge">04 · REWIND</span>
+                            <div class="spotify-card-top">
+                                <span class="track-badge">04 &middot; REWIND</span>
+                                <span class="track-tag-mini">EVENING / RESET</span>
+                            </div>
                             <iframe title="Spotify Track 04 - Rewind"
                                 src="https://open.spotify.com/embed/track/0M91hEFeafWmVhpl49H6Pu?utm_source=generator&si=425a74066ef442f6"
                                 width="100%" height="152" frameborder="0"
@@ -341,14 +475,30 @@
 
             </section>
 
-            <!-- Back-to-top button above copyright footer -->
-            <div class="top-arrow-wrap">
-                <button type="button" class="top-arrow-btn" onclick="scrollToTop()" title="Back to top" aria-label="Back to top">
-                    &uarr;
-                </button>
+            <!-- Previous / Next section navigation & back-to-top button at bottom -->
+            <div class="bottom-nav-row">
+                <div class="bottom-section-links">
+                    <a href="index.html" class="prev-page-btn" onclick="goNextPage(event, 'index.html')">
+                        <span class="prev-page-arrow" aria-hidden="true">&larr;</span>
+                        <span class="prev-page-label">Previous Section</span>
+                        <span class="prev-page-title">Home</span>
+                    </a>
+
+                    <a href="education.html" class="next-page-btn" onclick="goNextPage(event, 'education.html')">
+                        <span class="next-page-label">Next Section</span>
+                        <span class="next-page-title">Education</span>
+                        <span class="next-page-arrow" aria-hidden="true">&rarr;</span>
+                    </a>
+                </div>
+
+                <div class="top-arrow-wrap">
+                    <button type="button" class="top-arrow-btn" onclick="scrollToTop()" title="Back to top" aria-label="Back to top">
+                        &uarr;
+                    </button>
+                </div>
             </div>
 
-            <!-- Footer -->
+            <!-- Page footer -->
             <footer>
                 <p>
                     Copyright &copy; 2026 NURUL HUSNA BINTI ABDULLAH ZAWAWI.
@@ -359,55 +509,60 @@
         </main>
     </div>
 
-    <!-- Interactive scripts for clock, text size, skills, and Spotify view -->
-    <script>
+    <!-- Full photo lightbox modal -->
+    <div class="photo-lightbox" id="photo-lightbox" role="dialog" aria-modal="true" aria-label="Full size photo preview" onclick="handleLightboxBackdrop(event)">
+        <div class="photo-lightbox-box">
+            <button type="button" class="photo-lightbox-close" onclick="closePhotoLightbox()" aria-label="Close photo preview" title="Close">&times;</button>
+            <img id="lightbox-img" src="" alt="" class="photo-lightbox-img">
+        </div>
+    </div>
 
-        // Update live date and time in the top bar
+    <!-- Interactive scripts for clock, text size, interests, skills, Spotify view, lightbox, and page transitions -->
+    <script>
+        const totalTracks = 4;
+
+        // Refresh live date and time display in 12-hour format
         function updateClock() {
             const now = new Date();
-            const dateOptions = { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' };
-            const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true };
 
-            const dateEl = document.getElementById("date");
-            const timeEl = document.getElementById("time");
+            const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+            const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
-            if (dateEl) {
-                dateEl.textContent = now.toLocaleDateString('en-US', dateOptions);
-            }
-            if (timeEl) {
-                timeEl.textContent = now.toLocaleTimeString('en-US', timeOptions);
-            }
+            const dayName = days[now.getDay()];
+            const dayNum = String(now.getDate()).padStart(2, '0');
+            const monthName = months[now.getMonth()];
+            const yearNum = now.getFullYear();
+
+            let hours24 = now.getHours();
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            const ampm = hours24 >= 12 ? 'PM' : 'AM';
+
+            let hours12 = hours24 % 12;
+            if (hours12 === 0) hours12 = 12;
+            const hoursStr = String(hours12).padStart(2, '0');
+
+            const dateEl = document.getElementById('clock-date');
+            const timeEl = document.getElementById('clock-time');
+
+            if (dateEl) dateEl.textContent = `${dayName}, ${dayNum} ${monthName} ${yearNum}`;
+            if (timeEl) timeEl.textContent = `${hoursStr}:${minutes}:${seconds} ${ampm}`;
         }
 
-        // Apply font scale to root and main containers so all text responds
+        // Adjust root font size within clamped bounds
         let currentFontPercent = 100;
-        function applyFontSize(percent) {
-            currentFontPercent = Math.min(130, Math.max(85, percent));
-            document.documentElement.style.fontSize = currentFontPercent + '%';
-
-            const targets = document.querySelectorAll('main, header, footer');
-            targets.forEach((el) => {
-                el.style.zoom = currentFontPercent === 100 ? '' : (currentFontPercent / 100);
-            });
-
-            try {
-                localStorage.setItem('siteFontPercent', String(currentFontPercent));
-            } catch (e) {
-                // Skip saving if storage is blocked
-            }
-        }
-
-        // Adjust font size up or down in 10% steps
         function changeFontSize(step) {
-            applyFontSize(currentFontPercent + (step * 10));
+            currentFontPercent = Math.min(130, Math.max(85, currentFontPercent + (step * 10)));
+            document.documentElement.style.fontSize = currentFontPercent + '%';
         }
 
-        // Reset font size back to 100%
+        // Reset root font size back to 100%
         function resetFontSize() {
-            applyFontSize(100);
+            currentFontPercent = 100;
+            document.documentElement.style.fontSize = '100%';
         }
 
-        // Smooth scroll back to top of the page
+        // Smoothly scroll back to the top of the page
         function scrollToTop() {
             window.scrollTo({
                 top: 0,
@@ -415,100 +570,173 @@
             });
         }
 
-        document.addEventListener('DOMContentLoaded', () => {
-            // Restore saved font size if available
-            try {
-                const savedSize = Number(localStorage.getItem('siteFontPercent'));
-                if (savedSize) {
-                    applyFontSize(savedSize);
-                }
-            } catch (e) {
-                // Skip reading if storage is blocked
+        // Toggle expandable interest list
+        function toggleInterestList(cardEl) {
+            if (!cardEl) return;
+            const isOpen = cardEl.classList.toggle('is-open');
+            cardEl.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        function handleInterestKey(event, cardEl) {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                toggleInterestList(cardEl);
+            }
+        }
+
+        // Sync active Spotify counter, tab highlight, and spotlight card
+        function updateSpotifyCounter(index) {
+            const counterEl = document.getElementById('spotify-counter');
+            const clampedIndex = Math.min(totalTracks - 1, Math.max(0, index));
+            if (counterEl) {
+                counterEl.textContent = `${String(clampedIndex + 1).padStart(2, '0')} / ${String(totalTracks).padStart(2, '0')}`;
             }
 
+            const tabButtons = document.querySelectorAll('.spotify-tab-btn');
+            tabButtons.forEach((btn, idx) => {
+                btn.classList.toggle('active-tab', idx === clampedIndex);
+            });
+
+            const cards = document.querySelectorAll('#spotify-grid .spotify-card');
+            cards.forEach((card, idx) => {
+                card.classList.toggle('is-spotlight', idx === clampedIndex);
+            });
+        }
+
+        // Update active track counter while horizontally scrolling in Slide Strip mode
+        function updateSlideTrackIndicator() {
+            const grid = document.getElementById('spotify-grid');
+            if (!grid || !grid.classList.contains('slide-mode')) return;
+
+            const cards = Array.from(grid.querySelectorAll('.spotify-card'));
+            if (cards.length === 0) return;
+
+            const maxScroll = Math.max(0, grid.scrollWidth - grid.clientWidth);
+            if (maxScroll > 0 && grid.scrollLeft >= maxScroll - 8) {
+                updateSpotifyCounter(totalTracks - 1);
+                return;
+            }
+
+            let closestIndex = 0;
+            let smallestDiff = Infinity;
+
+            cards.forEach((card, idx) => {
+                const cardLeft = card.offsetLeft - grid.offsetLeft;
+                const diff = Math.abs(grid.scrollLeft - cardLeft);
+                if (diff < smallestDiff) {
+                    smallestDiff = diff;
+                    closestIndex = idx;
+                }
+            });
+
+            updateSpotifyCounter(closestIndex);
+        }
+
+        // Animate page exit before navigating to another section
+        function goNextPage(event, targetUrl) {
+            event.preventDefault();
+            const trigger = event.currentTarget;
+            if (trigger) {
+                trigger.classList.add('is-pressed');
+            }
+            document.body.classList.add('slide-next-out');
+            setTimeout(() => {
+                window.location.href = targetUrl;
+            }, 260);
+        }
+
+        // Open full-size photo lightbox modal
+        function openPhotoLightbox(src, altText) {
+            const lightbox = document.getElementById('photo-lightbox');
+            const img = document.getElementById('lightbox-img');
+            if (!lightbox || !img) return;
+            img.src = src;
+            img.alt = altText || 'Full size photo';
+            lightbox.classList.add('is-open');
+        }
+
+        function closePhotoLightbox() {
+            const lightbox = document.getElementById('photo-lightbox');
+            if (lightbox) {
+                lightbox.classList.remove('is-open');
+            }
+        }
+
+        function handleLightboxBackdrop(event) {
+            if (event.target && event.target.id === 'photo-lightbox') {
+                closePhotoLightbox();
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
             updateClock();
             setInterval(updateClock, 1000);
 
-            // Show selected skill details in the spotlight box
-            const skillChips = document.querySelectorAll('.skill-chip');
-            const skillSpotlightBox = document.getElementById('skill-spotlight-box');
+            // Press state for Home and Next buttons
+            const prevBtn = document.querySelector('.prev-page-btn');
+            const nextBtn = document.querySelector('.next-page-btn');
+            [prevBtn, nextBtn].forEach((btn) => {
+                if (!btn) return;
+                btn.addEventListener('pointerdown', () => btn.classList.add('is-pressed'));
+                btn.addEventListener('pointerup', () => btn.classList.remove('is-pressed'));
+                btn.addEventListener('pointerleave', () => btn.classList.remove('is-pressed'));
+            });
 
-            skillChips.forEach((chip) => {
+            // Skill chip spotlight toggle
+            const chips = document.querySelectorAll('.skill-chip');
+            const spotlightBox = document.getElementById('skill-spotlight-box');
+            chips.forEach((chip) => {
                 chip.addEventListener('click', () => {
-                    skillChips.forEach((c) => c.classList.remove('active-chip'));
+                    chips.forEach((c) => c.classList.remove('active-chip'));
                     chip.classList.add('active-chip');
-
-                    const note = chip.getAttribute('data-skill-note');
-                    if (note && skillSpotlightBox) {
-                        const parts = note.split(':');
-                        const heading = parts.shift();
-                        const rest = parts.join(':');
-
-                        skillSpotlightBox.textContent = '';
-                        const strongEl = document.createElement('strong');
-                        strongEl.textContent = `${heading}:`;
-                        skillSpotlightBox.appendChild(strongEl);
-                        skillSpotlightBox.appendChild(document.createTextNode(rest));
+                    const note = chip.getAttribute('data-skill-note') || '';
+                    if (spotlightBox && note.includes(':')) {
+                        const colonIdx = note.indexOf(':');
+                        const label = note.slice(0, colonIdx);
+                        const desc = note.slice(colonIdx + 1).trim();
+                        spotlightBox.innerHTML = `<strong>${label}:</strong> ${desc}`;
                     }
                 });
             });
 
-            // Toggle between full grid and single-track spotlight view
-            const modeButtons = document.querySelectorAll('.spotify-mode-btn');
-            const spotifyGrid = document.getElementById('spotify-grid');
-            const spotifyTabRow = document.getElementById('spotify-tab-row');
-            const spotifyTabs = document.querySelectorAll('.spotify-tab-btn');
-            const spotifyCards = document.querySelectorAll('.spotify-card');
-
-            function applySpotifyTrackFilter(activeIndex) {
-                spotifyCards.forEach((card) => {
-                    const index = Number(card.getAttribute('data-track-index'));
-
-                    card.classList.toggle('hidden-track', index !== activeIndex);
+            // Spotify view mode & tab buttons
+            const grid = document.getElementById('spotify-grid');
+            document.querySelectorAll('.spotify-mode-btn').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.spotify-mode-btn').forEach((b) => b.classList.remove('active-mode'));
+                    btn.classList.add('active-mode');
+                    const mode = btn.getAttribute('data-mode');
+                    if (grid) {
+                        grid.classList.toggle('slide-mode', mode === 'slide');
+                        grid.classList.toggle('single-mode', mode === 'single');
+                    }
                 });
+            });
+
+            document.querySelectorAll('.spotify-tab-btn').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const idx = Number(btn.getAttribute('data-index') || 0);
+                    updateSpotifyCounter(idx);
+                    if (grid && grid.classList.contains('slide-mode')) {
+                        const targetCard = grid.querySelector(`.spotify-card[data-track-index="${idx}"]`);
+                        if (targetCard) {
+                            grid.scrollTo({
+                                left: targetCard.offsetLeft - grid.offsetLeft,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+
+            if (grid) {
+                grid.addEventListener('scroll', updateSlideTrackIndicator, { passive: true });
             }
 
-            modeButtons.forEach((btn) => {
-                btn.addEventListener('click', () => {
-                    modeButtons.forEach((b) => b.classList.remove('active-mode'));
-                    btn.classList.add('active-mode');
-
-                    const mode = btn.getAttribute('data-mode');
-
-                    if (mode === 'single') {
-                        spotifyGrid.classList.add('spotlight-mode');
-                        spotifyTabRow.classList.add('show-tabs');
-
-                        const activeTab = document.querySelector('.spotify-tab-btn.active-tab');
-                        const index = activeTab ? Number(activeTab.getAttribute('data-index')) : 0;
-
-                        applySpotifyTrackFilter(index);
-                    } else {
-                        spotifyGrid.classList.remove('spotlight-mode');
-                        spotifyTabRow.classList.remove('show-tabs');
-
-                        spotifyCards.forEach((card) => {
-                            card.classList.remove('hidden-track');
-                        });
-                    }
-                });
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closePhotoLightbox();
             });
-
-            // Switch visible track when a tab is clicked in spotlight view
-            spotifyTabs.forEach((tab) => {
-                tab.addEventListener('click', () => {
-                    spotifyTabs.forEach((t) => t.classList.remove('active-tab'));
-                    tab.classList.add('active-tab');
-
-                    const index = Number(tab.getAttribute('data-index'));
-
-                    applySpotifyTrackFilter(index);
-                });
-            });
-
         });
-
     </script>
-
 </body>
 </html>
