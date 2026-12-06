@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Nurul Husna</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <!-- Top marquee banner -->
+    <marquee class="top-marquee" behavior="scroll" direction="left">
+        ✮⋆˙ WELCOME TO HUSNAAWIE'S PAGE ! ˙⋆✮
+    </marquee>
+
+    <!-- Main page layout wrapper -->
+    <div class="page-wrapper">
+        <!-- Left sidebar navigation -->
+        <nav class="left-sidebar" aria-label="Main navigation">
+            <!-- Live date and time widget -->
+            <div class="sidebar-datetime" aria-live="polite">
+                <div class="clock-top-row">
+                    <span class="clock-pill">LIVE</span>
+                    <span class="clock-date" id="date">Loading...</span>
+                </div>
+
+                <div class="clock-time" id="time">
+                    00:00:00 AM
+                </div>
+            </div>
+
+            <!-- Page navigation links -->
+            <a href="index.html" class="nav-link">HOME</a>
+            <a href="biodata.html" class="nav-link">BIODATA</a>
+            <a href="education.html" class="nav-link">EDUCATION</a>
+            <a href="experience.html" class="nav-link">EXPERIENCE</a>
+            <a href="family.html" class="nav-link">FAMILY</a>
+            <a href="gallery.html" class="nav-link">GALLERY</a>
+            <a href="contact.html" class="nav-link active">CONTACT</a>
+
+            <!-- Font size controls below CONTACT -->
+            <div class="sidebar-text-size" aria-label="Font size controls">
+                <span class="dock-label">Text Size</span>
+                <div class="dock-buttons">
+                    <button type="button" class="font-btn" onclick="changeFontSize(-1)" title="Decrease text size">A-</button>
+                    <button type="button" class="font-btn" onclick="resetFontSize()" title="Reset text size">A</button>
+                    <button type="button" class="font-btn" onclick="changeFontSize(1)" title="Increase text size">A+</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main content area -->
+        <main class="content-area">
+            <section id="contact" class="section active-section">
+                <!-- Main section heading -->
+                <h2>Get In Touch</h2>
+
+                <!-- Stacked layout for Direct info and Social media -->
+                <div class="contact-stack">
+                    <!-- Top card: Direct contact details -->
+                    <div class="contact-card direct-card">
+                        <div class="card-header">
+                            <h3>Direct info</h3>
+                        </div>
+
+                        <!-- Direct contact details -->
+                        <div class="info-rows">
+                            <div class="info-row">
+                                <span class="info-badge">Email</span>
+                                <div class="info-action-group">
+                                    <span class="info-value" id="contact-email">husnaawie19@gmail.com</span>
+                                    <button type="button" class="copy-btn" data-copy-target="contact-email" aria-label="Copy email address">Copy</button>
+                                </div>
+                            </div>
+
+                            <div class="info-row">
+                                <span class="info-badge">Phone</span>
+                                <div class="info-action-group">
+                                    <span class="info-value" id="contact-phone">019-5888769</span>
+                                    <button type="button" class="copy-btn" data-copy-target="contact-phone" aria-label="Copy phone number">Copy</button>
+                                </div>
+                            </div>
+
+                            <div class="info-row">
+                                <span class="info-badge">Location</span>
+                                <span class="info-value">Segamat, Johor</span>
+                            </div>
+                        </div>
+
+                        <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
+                    </div>
+
+                    <!-- Bottom card: Social media links -->
+                    <div class="contact-card socials-card">
+                        <div class="card-header">
+                            <h3>Social media</h3>
+                        </div>
+
+                        <!-- Social media link tiles -->
+                        <div class="social-links">
+                            <a href="https://wa.me/60195888769" target="_blank" rel="noopener noreferrer" class="social-tile tile-whatsapp" title="WhatsApp" aria-label="WhatsApp">
+                                <span class="social-arrow">↗</span>
+                                <span class="social-icon-frame">
+                                    <img src="whatsapp logo.webp" alt="WhatsApp">
+                                </span>
+                                <span class="social-label">WhatsApp</span>
+                                <span class="social-sub">Direct chat</span>
+                            </a>
+
+                            <a href="https://www.facebook.com/profile.php?id=61593140915004" target="_blank" rel="noopener noreferrer" class="social-tile tile-facebook" title="Facebook" aria-label="Facebook">
+                                <span class="social-arrow">↗</span>
+                                <span class="social-icon-frame">
+                                    <img src="facebook logo.png" alt="Facebook">
+                                </span>
+                                <span class="social-label">Facebook</span>
+                                <span class="social-sub">My profile</span>
+                            </a>
+
+                            <a href="https://www.instagram.com/nhvsna_/" target="_blank" rel="noopener noreferrer" class="social-tile tile-instagram" title="Instagram" aria-label="Instagram">
+                                <span class="social-arrow">↗</span>
+                                <span class="social-icon-frame">
+                                    <img src="instagram logo.png" alt="Instagram">
+                                </span>
+                                <span class="social-label">Instagram</span>
+                                <span class="social-sub">@nhvsna_</span>
+                            </a>
+
+                            <a href="https://www.tiktok.com/@nhusnaz._" target="_blank" rel="noopener noreferrer" class="social-tile tile-tiktok" title="TikTok" aria-label="TikTok">
+                                <span class="social-arrow">↗</span>
+                                <span class="social-icon-frame">
+                                    <img src="tiktok logo.webp" alt="TikTok">
+                                </span>
+                                <span class="social-label">TikTok</span>
+                                <span class="social-sub">@nhusnaz._</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Page footer -->
+            <footer>
+                <p>
+                    Copyright &copy; 2026 NURUL HUSNA BINTI ABDULLAH ZAWAWI.
+                    All Rights Reserved.
+                </p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Live clock, text size & copy script -->
+    <script>
+        // Update single sidebar clock display
+        function updateClock() {
+            const now = new Date();
+            const dateOptions = { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' };
+            const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true };
+
+            const dateEl = document.getElementById('date');
+            const timeEl = document.getElementById('time');
+
+            if (dateEl) {
+                dateEl.textContent = now.toLocaleDateString('en-US', dateOptions);
+            }
+            if (timeEl) {
+                timeEl.textContent = now.toLocaleTimeString('en-US', timeOptions);
+            }
+        }
+
+        // Store original computed font size (in px) for each text element
+        const originalFontSizes = new WeakMap();
+        const textSelectors = [
+            'h2', 'h3', 'h4', 'p', 'span', 'a', 'button', 'li', 'th', 'td', 'caption', 'strong'
+        ].join(',');
+
+        function cacheOriginalFontSizes() {
+            const elements = document.querySelectorAll(textSelectors);
+            elements.forEach((el) => {
+                if (el.closest('.sidebar-text-size') || el.closest('.sidebar-datetime')) {
+                    return;
+                }
+                if ((el.tagName === 'TD' || el.tagName === 'DIV') && el.children.length > 0) {
+                    return;
+                }
+                const computedSize = parseFloat(window.getComputedStyle(el).fontSize);
+                if (!Number.isNaN(computedSize)) {
+                    originalFontSizes.set(el, computedSize);
+                }
+            });
+        }
+
+        // Apply font scale to all cached text elements while keeping 100% identical to original
+        let currentFontPercent = 100;
+        function applyFontSize(percent) {
+            const numericPercent = Number(percent);
+            if (Number.isNaN(numericPercent)) return;
+
+            currentFontPercent = Math.min(130, Math.max(85, numericPercent));
+            const scale = currentFontPercent / 100;
+
+            const elements = document.querySelectorAll(textSelectors);
+            elements.forEach((el) => {
+                const baseSize = originalFontSizes.get(el);
+                if (baseSize) {
+                    el.style.fontSize = (baseSize * scale) + 'px';
+                }
+            });
+
+            try {
+                localStorage.setItem('siteFontPercent', String(currentFontPercent));
+            } catch (e) {
+                // Skip saving if storage is blocked
+            }
+        }
+
+        // Adjust font size up or down in 10% steps
+        function changeFontSize(step) {
+            applyFontSize(currentFontPercent + (step * 10));
+        }
+
+        // Reset font size back to original 100%
+        function resetFontSize() {
+            applyFontSize(100);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            cacheOriginalFontSizes();
+
+            try {
+                const savedSize = Number(localStorage.getItem('siteFontPercent'));
+                if (savedSize >= 85 && savedSize <= 130) {
+                    applyFontSize(savedSize);
+                }
+            } catch (e) {
+                // Skip reading if storage is blocked
+            }
+
+            updateClock();
+            setInterval(updateClock, 1000);
+
+            const copyButtons = document.querySelectorAll('.copy-btn');
+            const feedbackEl = document.getElementById('copy-feedback');
+
+            copyButtons.forEach((btn) => {
+                btn.addEventListener('click', async () => {
+                    const targetId = btn.getAttribute('data-copy-target');
+                    const targetEl = document.getElementById(targetId);
+                    if (!targetEl) return;
+
+                    const textToCopy = targetEl.textContent.trim();
+                    try {
+                        await navigator.clipboard.writeText(textToCopy);
+                        const originalLabel = btn.textContent;
+                        btn.textContent = 'Copied';
+                        if (feedbackEl) {
+                            feedbackEl.textContent = `Copied "${textToCopy}" to clipboard.`;
+                        }
+                        setTimeout(() => {
+                            btn.textContent = originalLabel;
+                        }, 1600);
+                    } catch {
+                        if (feedbackEl) {
+                            feedbackEl.textContent = `Value: ${textToCopy}`;
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | Nurul Husna</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="education.css">
+</head>
+<body>
+
+    <!-- Scrolling welcome banner at the top -->
+    <marquee class="top-marquee" behavior="scroll" direction="left">
+        ✮⋆˙ WELCOME TO HUSNAAWIE'S PAGE ! ˙⋆✮
+    </marquee>
+
+    <div class="page-wrapper">
+
+        <!-- Left navigation sidebar -->
+        <nav class="left-sidebar" aria-label="Main navigation">
+
+            <!-- Live date and time widget -->
+            <div class="sidebar-datetime" aria-live="polite">
+                <div class="clock-top-row">
+                    <span class="clock-pill">LIVE</span>
+                    <span class="clock-date" id="date">Loading...</span>
+                </div>
+
+                <div class="clock-time" id="time">
+                    00:00:00 AM
+                </div>
+            </div>
+
+            <!-- Page navigation links -->
+            <a href="index.html" class="nav-link">HOME</a>
+            <a href="biodata.html" class="nav-link">BIODATA</a>
+            <a href="education.html" class="nav-link active">EDUCATION</a>
+            <a href="experience.html" class="nav-link">EXPERIENCE</a>
+            <a href="family.html" class="nav-link">FAMILY</a>
+            <a href="gallery.html" class="nav-link">GALLERY</a>
+            <a href="contact.html" class="nav-link">CONTACT</a>
+
+            <!-- Font size controls -->
+            <div class="sidebar-text-size" aria-label="Font size controls">
+                <span class="dock-label">Text Size</span>
+                <div class="dock-buttons">
+                    <button type="button" class="font-btn" onclick="changeFontSize(-1)" title="Decrease text size">A-</button>
+                    <button type="button" class="font-btn" onclick="resetFontSize()" title="Reset text size">A</button>
+                    <button type="button" class="font-btn" onclick="changeFontSize(1)" title="Increase text size">A+</button>
+                </div>
+            </div>
+
+        </nav>
+
+        <!-- Main content container -->
+        <main class="content-area">
+            <section id="education" class="section active-section">
+                <h2>Education</h2>
+
+                <!-- Responsive wrapper for the education table -->
+                <div class="edu-wrapper">
+                    <table class="custom-edu-table">
+                        <caption>Growing through every lesson, blooming through every season.</caption>
+                        <thead>
+                            <tr>
+                                <th>LEVEL</th>
+                                <th>PLACE</th>
+                                <th>YEAR</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Kindergarten entry -->
+                            <tr>
+                                <td>Kindergarten</td>
+                                <td>
+                                    Tabika Perpaduan Bandar Segamat <br>
+                                    <div class="school-row-layout">
+                                        <img src="tabika.webp" alt="Tabika Perpaduan Bandar Segamat" usemap="#tabikamap" width="200">
+                                        <!-- Framed note box beside image -->
+                                        <div class="school-note note-frame">
+                                            <strong>Click on the image:</strong><br>
+- Signboard on the wall → About Tabika<br>
+- Flag on the left → Location of Tabika Perpaduan Bandar Segamat
+                                        </div>
+                                    </div>
+                                    <p class="plain-subtext"></p>
+                                </td>
+                                <td>2011 - 2012</td>
+                            </tr>
+
+                            <!-- Primary school 1 (SK STAR) -->
+                            <tr>
+                                <td>Primary School</td>
+                                <td>
+                                    Sekolah Kebangsaan Temenggung Abdul Rahman (STAR)<br>
+                                    <div class="school-row-layout">
+                                        <img src="sekolah rendah 1.webp" alt="Sekolah Kebangsaan Temenggung Abdul Rahman" usemap="#starmap" width="200">
+                                        <!-- Framed note box beside image -->
+                                        <div class="school-note note-frame">
+                                            <strong>Click on the image:</strong><br>
+- School signboard on the wall → About SK STAR<br>
+- Welcome banner on the right → Location of Sekolah Kebangsaan Temenggung Abdul Rahman
+                                        </div>
+                                    </div>
+                                    <p class="plain-subtext"></p>
+                                </td>
+                                <td>2013 - 2015</td>
+                            </tr>
+
+                            <!-- Primary school 2 (SK Sri Rengit) -->
+                            <tr>
+                                <td>Primary School</td>
+                                <td>
+                                    Sekolah Kebangsaan Sri Rengit <br>
+                                    <div class="school-row-layout">
+                                        <img src="sekolah rendah 2.webp" alt="Sekolah Kebangsaan Sri Rengit" usemap="#srirengitmap" width="200">
+                                        <!-- Framed note box beside image -->
+                                        <div class="school-note note-frame">
+                                            <strong>Click on the image:</strong><br>
+- SK Sri Rengit signboard on the wall → About SK Sri Rengit<br>
+- Flagpoles in the center → Location of Sekolah Kebangsaan Sri Rengit
+                                        </div>
+                                    </div>
+                                    <!-- Result badge placed below image and note -->
+                                    <div class="result-badge result-below">
+                                        UPSR RESULT : 2A 1B 2C 1D
+                                    </div>
+                                    <p class="plain-subtext"></p>
+                                </td>
+                                <td>2016 - 2018</td>
+                            </tr>
+
+                            <!-- Secondary school entry (SMK Tun Sardon) -->
+                            <tr>
+                                <td>Secondary School</td>
+                                <td>
+                                    Sekolah Menengah Kebangsaan Tun Sardon (SMKTS) <br>
+                                    <div class="school-row-layout">
+                                        <img src="sekolah menengah.webp" alt="Sekolah Menengah Kebangsaan Tun Sardon" usemap="#smktsmap" width="200">
+                                        <!-- Framed note box beside image -->
+                                        <div class="school-note note-frame">
+                                            <strong>Click on the image:</strong><br>
+- Dewan PIBG / SMKTS signboard → About SMKTS<br>
+- Right side of campus → Location of Sekolah Menengah Kebangsaan Tun Sardon
+                                        </div>
+                                    </div>
+                                    <!-- Result badge placed below image and note -->
+                                    <div class="result-badge result-below">
+                                        SPM RESULT : 4A 4B 2C
+                                    </div>
+                                    <p class="plain-subtext"></p>
+                                </td>
+                                <td>2019 - 2023</td>
+                            </tr>
+
+                            <!-- University entry (UiTM Johor, Kampus Segamat) -->
+                            <tr>
+                                <td>University</td>
+                                <td>
+                                    Universiti Teknologi MARA Cawangan Johor, Kampus Segamat <br>
+                                    <div class="school-row-layout">
+                                        <img src="uitmsegamat.jpg" alt="UiTM Cawangan Johor Kampus Segamat" usemap="#uitmmap" width="200">
+                                        <!-- Framed note box beside image -->
+                                        <div class="school-note note-frame">
+                                            <strong>Click on the image:</strong><br>
+- UiTM Johor entrance signboard → About UiTM Johor<br>
+- Top-right UiTM emblem → Location of Universiti Teknologi MARA Cawangan Johor, Kampus Segamat
+                                        </div>
+                                    </div>
+                                    <!-- Semester results placed below image and note -->
+                                    <div class="result-badge result-list result-below">
+                                        <strong>SEMESTER RESULTS</strong>
+                                        <ul>
+                                            <li>SEMESTER 1 : 3.82 (DEAN LIST)</li>
+                                            <li>SEMESTER 2 : 3.62 (DEAN LIST)</li>
+                                            <li>SEMESTER 3 : 3.28</li>
+                                            <li>SEMESTER 4 : 3.61 (DEAN LIST)</li>
+                                        </ul>
+                                    </div>
+                                    <p class="plain-subtext"></p>
+                                </td>
+                                <td>2024 - Present</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Image map for Tabika Perpaduan Bandar Segamat -->
+                <map name="tabikamap">
+                    <area shape="rect" coords="92,55,142,74" href="https://perpaduan.edu.my/cms/tentang-kami" alt="About Tabika" onclick="openEduAlert(event, this.href, 'Tabika Perpaduan Bandar Segamat — redirecting to About Tabika info!')">
+                    <area shape="rect" coords="25,0,72,38" href="https://maps.google.com/?q=Tabika+Perpaduan+Bandar+Segamat" alt="Location of Tabika Perpaduan Bandar Segamat" onclick="openEduAlert(event, this.href, 'Tabika Perpaduan Bandar Segamat — redirecting to Location of Tabika Perpaduan Bandar Segamat!')">
+                </map>
+
+                <!-- Image map for SK Temenggung Abdul Rahman (STAR) -->
+                <map name="starmap">
+                    <area shape="rect" coords="108,52,166,76" href="https:https://starsegamat.blogspot.com/=SK+Temenggung+Abdul+Rahman+Segamat" alt="About SK STAR" onclick="openEduAlert(event, this.href, 'SK Temenggung Abdul Rahman (STAR) — redirecting to school info!')">
+                    <area shape="rect" coords="148,80,178,125" href="https://maps.google.com/?q=SK+Temenggung+Abdul+Rahman+Segamat" alt="Location of Sekolah Kebangsaan Temenggung Abdul Rahman" onclick="openEduAlert(event, this.href, 'SK Temenggung Abdul Rahman (STAR) — redirecting to Location of Sekolah Kebangsaan Temenggung Abdul Rahman!')">
+                </map>
+
+                <!-- Image map for SK Sri Rengit -->
+                <map name="srirengitmap">
+                    <area shape="rect" coords="132,62,188,82" href="https:https://myschool.daa-taa.com/school/sekolah-kebangsaan-sri-rengit-3947#general_information" alt="About SK Sri Rengit" onclick="openEduAlert(event, this.href, 'SK Sri Rengit — redirecting to school info!')">
+                    <area shape="rect" coords="85,52,108,92" href="https://maps.google.com/?q=SK+Sri+Rengit" alt="Location of Sekolah Kebangsaan Sri Rengit" onclick="openEduAlert(event, this.href, 'SK Sri Rengit — redirecting to Location of Sekolah Kebangsaan Sri Rengit!')">
+                </map>
+
+                <!-- Image map for SMK Tun Sardon -->
+                <map name="smktsmap">
+                    <area shape="rect" coords="34,25,118,46" href="https://myschool.daa-taa.com/school/Sekolah%20Menengah%20Kebangsaan%20Tun%20Sardon-4501#general_information" alt="About SMK Tun Sardon" onclick="openEduAlert(event, this.href, 'SMK Tun Sardon (SMKTS) — redirecting to school info!')">
+                    <area shape="rect" coords="138,20,192,78" href="https://maps.google.com/?q=SMK+Tun+Sardon" alt="Location of Sekolah Menengah Kebangsaan Tun Sardon" onclick="openEduAlert(event, this.href, 'SMK Tun Sardon (SMKTS) — redirecting to Location of Sekolah Menengah Kebangsaan Tun Sardon!')">
+                </map>
+
+                <!-- Image map for UiTM Cawangan Johor, Kampus Segamat -->
+                <map name="uitmmap">
+                    <area shape="rect" coords="62,62,138,88" href="https://johor.uitm.edu.my/kenali-kami-3/profil" alt="About UiTM Johor" onclick="openEduAlert(event, this.href, 'UiTM Cawangan Johor, Kampus Segamat — redirecting to campus info!')">
+                    <area shape="rect" coords="174,6,196,34" href="https://maps.google.com/?q=UiTM+Cawangan+Johor+Kampus+Segamat" alt="Location of Universiti Teknologi MARA Cawangan Johor, Kampus Segamat" onclick="openEduAlert(event, this.href, 'UiTM Cawangan Johor, Kampus Segamat — redirecting to Location of Universiti Teknologi MARA Cawangan Johor, Kampus Segamat!')">
+                </map>
+            </section>
+
+            <!-- Page footer -->
+            <footer>
+                <p>
+                    Copyright &copy; 2026 NURUL HUSNA BINTI ABDULLAH ZAWAWI.
+                    All Rights Reserved.
+                </p>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        // Show an alert before opening the mapped URL
+        function openEduAlert(event, url, message) {
+            event.preventDefault();
+            alert(message);
+            window.location.href = url;
+        }
+
+        // Update single sidebar clock display
+        function updateClock() {
+            const now = new Date();
+            const dateOptions = { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' };
+            const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true };
+
+            const dateEl = document.getElementById('date');
+            const timeEl = document.getElementById('time');
+
+            if (dateEl) {
+                dateEl.textContent = now.toLocaleDateString('en-US', dateOptions);
+            }
+            if (timeEl) {
+                timeEl.textContent = now.toLocaleTimeString('en-US', timeOptions);
+            }
+        }
+
+        // Store original computed font size (in px) for each text element
+        const originalFontSizes = new WeakMap();
+        const textSelectors = [
+            'h2', 'h3', 'h4', 'p', 'span', 'a', 'button', 'li', 'th', 'td', 'caption', 'strong'
+        ].join(',');
+
+        function cacheOriginalFontSizes() {
+            const elements = document.querySelectorAll(textSelectors);
+            elements.forEach((el) => {
+                if ((el.tagName === 'TD' || el.tagName === 'DIV') && el.children.length > 0) {
+                    return;
+                }
+                const computedSize = parseFloat(window.getComputedStyle(el).fontSize);
+                if (!Number.isNaN(computedSize)) {
+                    originalFontSizes.set(el, computedSize);
+                }
+            });
+        }
+
+        // Apply font scale to all cached text elements while keeping 100% identical to original
+        let currentFontPercent = 100;
+        function applyFontSize(percent) {
+            currentFontPercent = Math.min(130, Math.max(85, percent));
+            const scale = currentFontPercent / 100;
+
+            const elements = document.querySelectorAll(textSelectors);
+            elements.forEach((el) => {
+                const baseSize = originalFontSizes.get(el);
+                if (baseSize) {
+                    el.style.fontSize = (baseSize * scale) + 'px';
+                }
+            });
+
+            try {
+                localStorage.setItem('siteFontPercent', String(currentFontPercent));
+            } catch (e) {
+                // Skip saving if storage is blocked
+            }
+        }
+
+        // Adjust font size up or down in 10% steps
+        function changeFontSize(step) {
+            applyFontSize(currentFontPercent + (step * 10));
+        }
+
+        // Reset font size back to original 100%
+        function resetFontSize() {
+            applyFontSize(100);
+        }
+
+        // Start single clock and restore text size on DOM load
+        document.addEventListener('DOMContentLoaded', () => {
+            cacheOriginalFontSizes();
+
+            try {
+                const savedSize = Number(localStorage.getItem('siteFontPercent'));
+                if (savedSize) {
+                    applyFontSize(savedSize);
+                }
+            } catch (e) {
+                // Skip reading if storage is blocked
+            }
+
+            updateClock();
+            setInterval(updateClock, 1000);
+        });
+    </script>
+
+</body>
+</html>

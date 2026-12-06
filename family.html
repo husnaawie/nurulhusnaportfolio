@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family | Nurul Husna</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="family.css">
+</head>
+<body>
+
+    <!-- Scrolling welcome banner at the top -->
+    <marquee class="top-marquee" behavior="scroll" direction="left">
+        ✮⋆˙ WELCOME TO HUSNAAWIE'S PAGE ! ˙⋆✮
+    </marquee>
+
+    <div class="page-wrapper">
+        <!-- Left navigation sidebar -->
+        <nav class="left-sidebar" aria-label="Main navigation">
+            <!-- Live date and time widget -->
+            <div class="sidebar-datetime" aria-live="polite">
+                <div class="clock-top-row">
+                    <span class="clock-pill">LIVE</span>
+                    <span class="clock-date" id="date">Loading...</span>
+                </div>
+                <div class="clock-time" id="time">00:00:00 AM</div>
+            </div>
+
+            <!-- Page navigation links -->
+            <a href="index.html" class="nav-link">HOME</a>
+            <a href="biodata.html" class="nav-link">BIODATA</a>
+            <a href="education.html" class="nav-link">EDUCATION</a>
+            <a href="experience.html" class="nav-link">EXPERIENCE</a>
+            <a href="family.html" class="nav-link active">FAMILY</a>
+            <a href="gallery.html" class="nav-link">GALLERY</a>
+            <a href="contact.html" class="nav-link">CONTACT</a>
+
+            <!-- Font size controls -->
+            <div class="sidebar-text-size" aria-label="Font size controls">
+                <span class="dock-label">Text Size</span>
+                <div class="dock-buttons">
+                    <button type="button" class="font-btn" onclick="changeFontSize(-1)" title="Decrease text size">A-</button>
+                    <button type="button" class="font-btn" onclick="resetFontSize()" title="Reset text size">A</button>
+                    <button type="button" class="font-btn" onclick="changeFontSize(1)" title="Increase text size">A+</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main content container -->
+        <main class="content-area">
+            <section id="family" class="section active-section">
+                <h2>Family</h2>
+
+                <!-- Top image with a small text box underneath -->
+                <div class="family-top-wrap">
+                    <img src="family1.jpg" alt="Abdullah Zawawi Family" class="family-top-img">
+                    <div class="family-top-note-box">
+                        <p class="family-top-note">
+                            This is my family.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Family member cards with compact mini info boxes -->
+                <div class="family-mini-grid">
+                    <article class="family-mini-card">
+                        <div class="mini-card-top">
+                            <img src="family6.jpg" alt="Abdullah Zawawi bin Md Sum" class="mini-card-img">
+                            <span class="family-role">Father</span>
+                        </div>
+                        <div class="mini-info-stack">
+                            <div class="mini-info-box is-name">
+                                <span class="mini-label">Name</span>
+                                <span class="mini-val">Abdullah Zawawi bin Md Sum</span>
+                            </div>
+                            <div class="mini-info-box is-age">
+                                <span class="mini-label">Age</span>
+                                <span class="mini-val">55</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="family-mini-card">
+                        <div class="mini-card-top">
+                            <img src="family2.jpg" alt="Nolizah binti Zakaria" class="mini-card-img">
+                            <span class="family-role">Mother</span>
+                        </div>
+                        <div class="mini-info-stack">
+                            <div class="mini-info-box is-name">
+                                <span class="mini-label">Name</span>
+                                <span class="mini-val">Nolizah binti Zakaria</span>
+                            </div>
+                            <div class="mini-info-box is-age">
+                                <span class="mini-label">Age</span>
+                                <span class="mini-val">57</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="family-mini-card">
+                        <div class="mini-card-top">
+                            <img src="family3.jpg" alt="Nurul Najwa binti Abdullah Zawawi" class="mini-card-img">
+                            <span class="family-role">1<sup>st</sup> Sister</span>
+                        </div>
+                        <div class="mini-info-stack">
+                            <div class="mini-info-box is-name">
+                                <span class="mini-label">Name</span>
+                                <span class="mini-val">Nurul Najwa binti Abdullah Zawawi</span>
+                            </div>
+                            <div class="mini-info-box is-age">
+                                <span class="mini-label">Age</span>
+                                <span class="mini-val">27</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="family-mini-card">
+                        <div class="mini-card-top">
+                            <img src="family4.jpg" alt="Muhammad Zikri bin Abdullah Zawawi" class="mini-card-img">
+                            <span class="family-role">Brother</span>
+                        </div>
+                        <div class="mini-info-stack">
+                            <div class="mini-info-box is-name">
+                                <span class="mini-label">Name</span>
+                                <span class="mini-val">Muhammad Zikri bin Abdullah Zawawi</span>
+                            </div>
+                            <div class="mini-info-box is-age">
+                                <span class="mini-label">Age</span>
+                                <span class="mini-val">25</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="family-mini-card">
+                        <div class="mini-card-top">
+                            <img src="family5.jpg" alt="Nurul Nabihah binti Abdullah Zawawi" class="mini-card-img">
+                            <span class="family-role">2<sup>nd</sup> Sister</span>
+                        </div>
+                        <div class="mini-info-stack">
+                            <div class="mini-info-box is-name">
+                                <span class="mini-label">Name</span>
+                                <span class="mini-val">Nurul Nabihah binti Abdullah Zawawi</span>
+                            </div>
+                            <div class="mini-info-box is-age">
+                                <span class="mini-label">Age</span>
+                                <span class="mini-val">23</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="family-mini-card">
+                        <div class="mini-card-top">
+                            <img src="family7.jpg" alt="Nurul Husna binti Abdullah Zawawi" class="mini-card-img">
+                            <span class="family-role">Me</span>
+                        </div>
+                        <div class="mini-info-stack">
+                            <div class="mini-info-box is-name">
+                                <span class="mini-label">Name</span>
+                                <span class="mini-val">Nurul Husna binti Abdullah Zawawi</span>
+                            </div>
+                            <div class="mini-info-box is-age">
+                                <span class="mini-label">Age</span>
+                                <span class="mini-val">20</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Page footer -->
+            <footer>
+                <p>
+                    Copyright &copy; 2026 NURUL HUSNA BINTI ABDULLAH ZAWAWI.
+                    All Rights Reserved.
+                </p>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        // Update single sidebar clock display
+        function updateClock() {
+            const now = new Date();
+            const dateOptions = { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' };
+            const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true };
+
+            const dateEl = document.getElementById('date');
+            const timeEl = document.getElementById('time');
+
+            if (dateEl) {
+                dateEl.textContent = now.toLocaleDateString('en-US', dateOptions);
+            }
+            if (timeEl) {
+                timeEl.textContent = now.toLocaleTimeString('en-US', timeOptions);
+            }
+        }
+
+        // Store original computed font size (in px) for each text element
+        const originalFontSizes = new WeakMap();
+        const textSelectors = [
+            'h2', 'h3', 'h4', 'p', 'span', 'a', 'button', 'li', 'th', 'td', 'caption', 'strong'
+        ].join(',');
+
+        function cacheOriginalFontSizes() {
+            const elements = document.querySelectorAll(textSelectors);
+            elements.forEach((el) => {
+                if ((el.tagName === 'TD' || el.tagName === 'DIV') && el.children.length > 0) {
+                    return;
+                }
+                const computedSize = parseFloat(window.getComputedStyle(el).fontSize);
+                if (!Number.isNaN(computedSize)) {
+                    originalFontSizes.set(el, computedSize);
+                }
+            });
+        }
+
+        // Apply font scale to all cached text elements while keeping 100% identical to CSS on load
+        let currentFontPercent = 100;
+        function applyFontSize(percent) {
+            currentFontPercent = Math.min(130, Math.max(85, percent));
+            const scale = currentFontPercent / 100;
+
+            const elements = document.querySelectorAll(textSelectors);
+            elements.forEach((el) => {
+                const baseSize = originalFontSizes.get(el);
+                if (baseSize) {
+                    el.style.fontSize = (baseSize * scale) + 'px';
+                }
+            });
+        }
+
+        // Adjust font size up or down in 10% steps
+        function changeFontSize(step) {
+            applyFontSize(currentFontPercent + (step * 10));
+        }
+
+        // Reset font size back to original 100%
+        function resetFontSize() {
+            applyFontSize(100);
+        }
+
+        // Start single clock and keep initial CSS font sizes on load
+        document.addEventListener('DOMContentLoaded', () => {
+            cacheOriginalFontSizes();
+            updateClock();
+            setInterval(updateClock, 1000);
+        });
+    </script>
+
+</body>
+</html>

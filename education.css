@@ -1,0 +1,179 @@
+/* Main section heading */
+#education h2 {
+    font-family: 'Trebuchet MS';
+    color: #fff2b2;
+    font-size: 42px;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+/* Top marquee banner */
+.top-marquee {
+    display: block;
+    font-family: 'Trebuchet MS';
+    background-color: #3d112b;
+    color: #ffd9ec;
+    padding: 9px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    border-bottom: 1px solid #f4c2dc;
+}
+
+/* Table container card */
+.edu-wrapper {
+    margin-top: 16px;
+    margin-bottom: 18px;
+    overflow-x: auto;
+    background-color: #f7f4e4;
+    border: 1.5px solid #523f77;
+    border-radius: 14px;
+    padding: 20px 22px;
+    box-shadow: 0 4px 0 #523f77;
+}
+
+/* Main education table */
+.custom-edu-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Trebuchet MS';
+    background-color: #fff8d6;
+    border: 1.5px solid #523f77;
+}
+
+.custom-edu-table caption {
+    caption-side: bottom;
+    margin-top: 12px;
+    font-family: 'Trebuchet MS';
+    font-size: 13px;
+    color: #523f77;
+    font-weight: bold;
+}
+
+.custom-edu-table th,
+.custom-edu-table td {
+    border: 1px solid #523f77;
+    padding: 12px 14px;
+    text-align: left;
+    vertical-align: top;
+    font-family: 'Trebuchet MS';
+    color: #3a2c57;
+    font-size: 13.5px;
+    line-height: 1.5;
+}
+
+.custom-edu-table th {
+    background-color: #523f77;
+    color: #fff2b2;
+    font-size: 13px;
+    letter-spacing: 0.6px;
+    padding: 12px 14px;
+}
+
+/* Alternate row background for easier scanning */
+.custom-edu-table tbody tr:nth-child(even) td {
+    background-color: #f7f4e4;
+}
+
+/* School images inside table */
+.custom-edu-table img {
+    margin-top: 8px;
+    border-radius: 10px;
+    border: 1.5px solid #523f77;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Side-by-side layout for image map and note box */
+.school-row-layout {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.school-row-layout img {
+    margin-top: 0;
+    flex-shrink: 0;
+}
+
+/* Note box beside school image */
+.school-note {
+    --note-font-size: 12px;
+    --note-line-height: 1.5;
+    flex: 1;
+    min-width: 0;
+    font-family: 'Trebuchet MS';
+    font-size: var(--note-font-size);
+    color: #3a2c57;
+    line-height: var(--note-line-height);
+}
+
+/* Frame for the note box */
+.note-frame {
+    padding: 12px 14px;
+    background-color: #fff8d6;
+    border: 1.5px solid #523f77;
+    border-radius: 10px;
+    box-shadow: 0 3px 0 #523f77;
+}
+
+/* Result badge for UPSR, SPM, and semester results */
+.result-badge {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 7px 12px;
+    font-family: 'Trebuchet MS';
+    background-color: #fff2b2;
+    color: #523f77;
+    border: 1.5px solid #523f77;
+    border-radius: 8px;
+    box-shadow: 0 2px 0 #523f77;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Extra top spacing when placed below image and note row */
+.result-below {
+    margin-top: 10px;
+}
+
+/* Block list card for semester GPA results */
+.result-list {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    box-sizing: border-box;
+}
+
+.result-list ul {
+    margin: 6px 0 0 18px;
+    padding: 0;
+    font-weight: normal;
+}
+
+.result-list li {
+    margin-bottom: 4px;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 720px) {
+    .edu-wrapper {
+        padding: 16px;
+    }
+
+    .custom-edu-table th,
+    .custom-edu-table td {
+        padding: 11px 12px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 600px) {
+    .school-row-layout {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
